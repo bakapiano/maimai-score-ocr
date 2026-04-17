@@ -7,9 +7,10 @@ __pycache__/
 .vscode/
 .idea/
 
-# Models / weights (put in release or download separately)
-*.pt
-models/
+# Models / weights — large ones go in release, small ones committed
+yolo11n.pt
+yolo11s.pt
+runs/
 
 # Datasets (distributed via GitHub Release)
 data/covers/
@@ -37,4 +38,3 @@ Thumbs.db
 
 # Release artifacts (uploaded separately, not in repo)
 *.zip
-cover_single_v*.pt

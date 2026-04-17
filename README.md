@@ -91,7 +91,7 @@ uv pip install -r requirements.txt
 ### 推理（现有权重）
 
 ```powershell
-# 从 Release 下载 cover_single_v5.pt
+# 权重已 commit 在 models/cover_single_v5.pt
 python scripts\predict_cover_sample.py 20
 # 输出 runs/cover/predict_mosaic_v5.jpg
 ```
