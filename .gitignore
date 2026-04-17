@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor
+.vscode/
+.idea/
+
+# Models / weights (put in release or download separately)
+*.pt
+models/
+
+# Datasets (distributed via GitHub Release)
+data/covers/
+data/music_map.json
+classified/
+classified_v2/
+training/yolo/cover_single/train/
+training/yolo/cover_single/val/
+training/yolo/_export_*/
+training/yolo/maimai_*/
+training/yolo/mixed/
+training/classifier/
+scripts/training/raw_images/
+
+# Training outputs
+runs/
+
+# Logs
+*.log
+iterative_run.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Release artifacts (uploaded separately, not in repo)
+*.zip
+cover_single_v*.pt

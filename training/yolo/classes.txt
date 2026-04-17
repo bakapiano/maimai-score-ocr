@@ -1,0 +1,13 @@
+combo
+cover
+difficulty_level
+difficulty_tag
+difficulty_type
+dx_score
+fc
+has_touch
+rating_base
+rating_rank
+rating_total
+score
+title
